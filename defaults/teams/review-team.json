@@ -1,0 +1,7 @@
+{
+  "name": "review-team",
+  "title": "Parallel Review Team",
+  "description": "Explorer discovers target files, then Reviewers audit them in parallel.",
+  "roles": ["explorer", "reviewer"],
+  "workflow": "parallel_review"
+}

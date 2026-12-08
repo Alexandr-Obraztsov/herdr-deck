@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "place": "none",
+  "title": "Herdr Deck",
+  "focusable": true,
+  "palette": [
+    {
+      "title": "Herdr Deck: Open",
+      "command": "mod.open",
+      "args": { "name": "herdr-deck" },
+      "words": "agents workflows deck subagents orchestration"
+    }
+  ]
+}

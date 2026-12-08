@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+"""CLI entrypoint for hc-deck / hc-state."""
+from __future__ import annotations
+
+import os
+import sys
+from pathlib import Path
+
+# Support running directly from repo checkout or installed ~/.local/lib/herdr-deck
+_HERE = Path(__file__).resolve()
+_CANDIDATES = [
+    _HERE.parent.parent,
+    Path.home() / ".local" / "lib" / "herdr-deck",
+]
+for _p in _CANDIDATES:
+    if (_p / "herdr_deck").is_dir() and str(_p) not in sys.path:
+        sys.path.insert(0, str(_p))
+        break
+
+from herdr_deck.cli import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())
